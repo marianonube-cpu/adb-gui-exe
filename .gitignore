@@ -1,0 +1,11 @@
+# PyInstaller build folders
+build/
+dist/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local environment
+.venv/
+venv/
